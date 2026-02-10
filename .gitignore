@@ -1,19 +1,14 @@
-# Binaries
-alertmanager-*
-prometheus-*
-node_exporter*
-amtool
-promtool
-
-# Data folders
+# Alertmanager
+alertmanager/alertmanager.log
+alertmanager/alertmanager-*.tar.gz
+alertmanager/alertmanager-binary
 alertmanager/data/
+
+# Node exporter
+node_exporter-*.tar.gz
+
+# Prometheus
 prometheus/data/
-
-# Python virtual environment
-venv/
-
-# OS junk
-*.swp
-*.DS_Store
-__pycache__/
+prometheus/prometheus-*.tar.gz
+prometheus-2.49.1.linux-amd64/
 
