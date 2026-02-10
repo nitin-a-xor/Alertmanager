@@ -1,20 +1,19 @@
 # Binaries
-*.tar.gz
-prometheus-*
 alertmanager-*
+prometheus-*
+node_exporter*
 amtool
 promtool
-node_exporter
-*.log
 
-# Data directories
-prometheus/data/
+# Data folders
 alertmanager/data/
+prometheus/data/
 
 # Python virtual environment
 venv/
 
-# OS files
+# OS junk
 *.swp
 *.DS_Store
 __pycache__/
+
